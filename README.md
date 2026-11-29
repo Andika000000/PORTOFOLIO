@@ -1,27 +1,13 @@
-# ANDIKA — Multi-page Creative Portfolio
+# Andika Creative Portfolio — GitHub Pages
 
-Website portofolio multi-halaman dengan tiga bidang: Content Creator & Canva Design, UI/UX Design, dan Event Organizer.
+Versi self-contained untuk GitHub Pages. CSS dan JavaScript sudah ditanam langsung ke setiap file HTML sehingga tidak memerlukan folder assets. Semua halaman HTML berada di root repository agar mudah diunggah melalui GitHub.
 
-## Struktur
-- `index.html` — beranda
-- `content-creator.html` — galeri Content Creator & Canva Design
-- `uiux.html` — galeri UI/UX Design
-- `event.html` — galeri Event Organizer
-- `projects/` — 18 halaman detail proyek
-- `assets/style.css` — desain dan responsivitas
-- `assets/script.js` — menu mobile
+## Upload
+1. Ekstrak ZIP ini.
+2. Buka repository PORTOFOLIO pada GitHub.
+3. Pilih Add file → Upload files.
+4. Pilih semua file di dalam folder hasil ekstrak (bukan folder pembungkusnya), lalu unggah ke root repository.
+5. Jika diminta, pilih Replace files / commit changes.
+6. Pastikan Settings → Pages menggunakan branch main dan folder /(root).
 
-## Upload ke GitHub Pages
-1. Ekstrak ZIP.
-2. Upload SEMUA isi folder ini ke root repository GitHub, bukan folder luarnya.
-3. Pastikan `index.html`, tiga halaman kategori, folder `assets`, dan folder `projects` berada di root.
-4. Commit changes.
-5. Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
-6. Tunggu Actions selesai dan buka URL GitHub Pages.
-
-## Gambar
-Website memakai gambar ilustrasi acak dari Unsplash melalui URL online. Gambar ini hanya placeholder dan perlu diganti dengan karya asli sebelum digunakan sebagai portofolio profesional. Untuk mengganti, ubah nilai `src` pada tag `<img>` di file HTML.
-
-## Kontak
-Email: Andikasatrio123@gmail.com
-LinkedIn: https://www.linkedin.com/in/andikasatrio21thn/
+`index.html` harus berada langsung di root repository.
